@@ -8,7 +8,9 @@
         <version>0.0.11</version>
     </parent>
     <artifactId>android-utils</artifactId>
-    <description>Helper components</description>
+    <name>SkyTube Android Utils</name>
+    <description>Helper components for the SkyTube app</description>
+    <url>https://github.com/SkyTubeTeam/components</url>
 
     <dependencies>
         <dependency>

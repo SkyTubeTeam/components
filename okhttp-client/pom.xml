@@ -8,8 +8,9 @@
         <version>0.0.11</version>
     </parent>
     <artifactId>okhttp-client</artifactId>
-    <name>okhttp-client</name>
-    <description>Http client using the OkHttp library</description>
+    <name>SkyTube OkHttp Client</name>
+    <description>NewPipe downloader implementation for SkyTube using OkHttp</description>
+    <url>https://github.com/SkyTubeTeam/components</url>
 
     <dependencies>
         <dependency>
